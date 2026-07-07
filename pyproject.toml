@@ -31,3 +31,32 @@ dev = [
     "build>=1.5.0",
     "twine>=6.2.0",
 ]
+
+keywords = [
+    "fastapi",
+    "pagination",
+    "sqlalchemy",
+    "async",
+    "pydantic",
+    "api",
+    "rest",
+    "page",
+    "backend",
+    "python"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: FastAPI",
+    "Framework :: Pydantic :: 2",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
