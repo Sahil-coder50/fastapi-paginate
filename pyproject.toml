@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fast-paginate"
+version = "0.1.0"
+description = "Pagination for FastAPI"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+
+authors = [
+    {name = "Sahil Sheoran", email = "sahilsheoran24@gmail.com"}
+]
+
+dependencies = [
+    "pydantic>=2.13.4",
+    "sqlalchemy>=2.0.51",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+license-files = ["LICENSE.txt"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = [
+    "build>=1.5.0",
+    "twine>=6.2.0",
+]
