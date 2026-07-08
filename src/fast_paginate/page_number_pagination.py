@@ -34,11 +34,11 @@ class ApiPaginateResponse(BaseModel, Generic[T]):
         )
 
 
-async def paginate(session, model, limit: int, offset: int):
+async def paginate(session, model, limit: int, offset: int, filters: Optional[list] = [], orders: Optional[list] = []):
     total_stmt = select(func.count()).select_from(model)
     total = await session.scalar(total_stmt)
 
-    items_stmt = select(model).offset(offset).limit(limit)
+    items_stmt = select(model).where(filters).offset(offset).limit(limit).order_by(*orders)
     result = await session.execute(items_stmt)
     items = result.scalars().all()
 
